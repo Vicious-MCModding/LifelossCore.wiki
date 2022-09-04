@@ -1,6 +1,6 @@
 Commands:
 lifeloss
-	givelives <players> <optional:amount> - Gives the players provided 1 life or <amount> lives.
+        givelives <players> <optional:amount> - Gives the players provided 1 life or <amount> lives.
 	seelives <optional:players> - Shows your lives or the lives of the players provided.
 	team
 		create <name> - Creates a team if you are not already in one, unless you are an admin.
